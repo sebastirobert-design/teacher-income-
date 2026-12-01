@@ -1,0 +1,6 @@
+{
+  "name": "TN Govt Tax Pro 2027",
+  "description": "Tamil Nadu Government Employees Income Tax Calculator (FY 2026-27 / AY 2027-28) with IFHRMS PDF parser, DA arrear & increment projections, and printable PDF statement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">TN Govt Tax Pro 2027</string>
+    <string name="tab_overview">Summary</string>
+    <string name="tab_schedule">12 Months</string>
+    <string name="tab_adjustments">Dues &amp; TDS</string>
+    <string name="tab_statement">PDF Report</string>
+
+    <string name="action_import_ifhrms">Import IFHRMS PDF</string>
+    <string name="action_load_sample">Load Sample Pay</string>
+    <string name="action_print_statement">Print Statement</string>
+    <string name="action_save_pdf">Save PDF</string>
+    <string name="action_share_pdf">Share PDF</string>
+    <string name="action_reset_all">Reset</string>
+
+    <string name="cd_import_pdf">Import IFHRMS Annual Salary Statement PDF</string>
+    <string name="cd_print_statement">Print Income Tax Statement PDF</string>
+    <string name="cd_save_statement">Save Income Tax Statement PDF to device</string>
+    <string name="cd_share_statement">Share Income Tax Statement PDF</string>
+    <string name="cd_edit_month">Edit monthly pay details</string>
+    <string name="cd_edit_employee">Edit employee details</string>
+    <string name="cd_reset_data">Reset all entries</string>
+</resources>
